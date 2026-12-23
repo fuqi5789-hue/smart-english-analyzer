@@ -1,0 +1,9 @@
+{
+  "id": "smart-english",
+  "name": "Smart English Analyzer",
+  "version": "2.3.1",
+  "minAppVersion": "1.5.0",
+  "description": "Get Chinese explanations of English words, phrases, sentences, and passages in your notes using DeepSeek. Compare words and review screenshot text.",
+  "author": "uki",
+  "isDesktopOnly": false
+}

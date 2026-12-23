@@ -1,0 +1,28 @@
+{
+  "name": "smart-english",
+  "version": "2.3.1",
+  "description": "Get Chinese explanations of English words, phrases, sentences, and passages in your notes using DeepSeek. Compare words and review screenshot text.",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --check main.js && node tests/verify.cjs",
+    "lint": "eslint main.js package.json manifest.json LICENSE"
+  },
+  "keywords": [],
+  "author": "uki",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "eslint": "^9.39.4",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "obsidian": "^1.16.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "private": true,
+  "overrides": {
+    "eslint-plugin-n": {
+      "minimatch": "11.0.21"
+    }
+  }
+}
