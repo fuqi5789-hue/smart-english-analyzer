@@ -1,0 +1,12 @@
+node_modules/
+.obsidian/
+data.json
+**/data.json
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.zip
+*.bak
+.DS_Store
